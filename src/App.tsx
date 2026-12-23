@@ -80,12 +80,11 @@ function App() {
           aria-hidden="true"
         >
           <img
-            src="/images/Img_4147.jpg"
+            src="/images/E18365EF-8AB3-4AD9-88B9-C4B77AB71D47.PNG"
             alt=""
             fetchPriority="high"
           />
           <div className="portrait-wash" />
-          <span className="portrait-caption">A point of view, in progress.</span>
         </motion.div>
 
         <div className="hero-copy">
@@ -303,16 +302,11 @@ function App() {
         >
           <div className="about-image">
             <img
-              src="/images/Img_4147.jpg"
-              alt="Thrailokya Siri"
+              src="/images/E18365EF-8AB3-4AD9-88B9-C4B77AB71D47.PNG"
+              alt=""
               loading="lazy"
             />
           </div>
-          <div className="about-stamp">
-            <Asterisk size={24} strokeWidth={1} aria-hidden="true" />
-            <span>Stay<br />curious</span>
-          </div>
-          <span className="about-image-caption">Student · Builder of ideas</span>
         </motion.div>
 
         <motion.div
